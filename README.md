@@ -1,5 +1,8 @@
 <h1 align="center">Hey, I'm Nelson 👋</h1>
-<p align="center">Backend developer in training — building systems that stay reliable under unpredictable user behavior</p>
+<p align="center">
+  Software engineering &amp; digital entertainment design student focused on backend and cybersecurity,<br>
+  building APIs that are secure by design
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nelson-fl%C3%B3rez-26b788435/" target="_blank" rel="noopener">LinkedIn</a> ·
@@ -7,14 +10,17 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img height="32" src="https://skillicons.dev/icons?i=java,spring,postgres,docker&theme=light" alt="Backend: java,spring,postgres,docker" title="Backend" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="32" src="https://skillicons.dev/icons?i=c,cpp,python&theme=light" alt="Languages: c,cpp,python" title="Languages" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="32" src="https://skillicons.dev/icons?i=cs,unity&theme=light" alt="Game Dev: cs,unity" title="Game Dev" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="32" src="https://skillicons.dev/icons?i=html,css,js,figma&theme=light" alt="Web &amp; Design: html,css,js,figma" title="Web &amp; Design" />
 </p>
 
 ---
 
 <p align="center">
-  <sub>📍 Medellín, Colombia &nbsp;·&nbsp; 🎓 Software Engineering & Digital Entertainment Design Engineering</sub>
+  <sub>📍 Medellín, Colombia</sub>
 </p>
