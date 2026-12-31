@@ -13,14 +13,16 @@
 <br>
 
 <p align="center">
-  <sub><b>Backend &amp; Infra</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Core Languages</b></sub><br>
+  <img src="./assets/stack-row-1.svg" alt="Backend &amp; Infra and Tools &amp; Security" /><br>
   <img height="32" src="https://skillicons.dev/icons?i=java,spring,postgres,docker&theme=light" alt="Backend: Java, Spring, PostgreSQL, Docker" title="Backend & Infra" />
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="32" src="https://skillicons.dev/icons?i=c,cpp,python&theme=light" alt="Languages: C, C++, Python" title="Core Languages" />
+  <img height="32" src="https://skillicons.dev/icons?i=linux,bash,git&theme=light" alt="Tools & Security: Linux, Bash, Git" title="Tools & Security" />
   <br><br>
-  <sub><b>Game Dev</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Web &amp; Design</b></sub><br>
+  <img src="./assets/stack-row-2.svg" alt="Core Languages, Game Dev and Web &amp; Design" /><br>
+  <img height="32" src="https://skillicons.dev/icons?i=c,cpp,python&theme=light" alt="Languages: C, C++, Python" title="Core Languages" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img height="32" src="https://skillicons.dev/icons?i=cs,unity&theme=light" alt="Game Dev: C#, Unity" title="Game Dev" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img height="32" src="https://skillicons.dev/icons?i=html,css,js,figma&theme=light" alt="Web & Design: HTML, CSS, JavaScript, Figma" title="Web & Design" />
 </p>
 
