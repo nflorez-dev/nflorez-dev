@@ -4,10 +4,14 @@
   building APIs that are secure by design
 </p>
 
+<br>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/nelson-fl%C3%B3rez-26b788435/" target="_blank" rel="noopener">LinkedIn</a> ·
   <a href="mailto:nflorez.dev@gmail.com">Email</a>
 </p>
+
+<br>
 
 <p align="center">
   <img height="32" src="https://skillicons.dev/icons?i=java,spring,postgres,docker&theme=light" alt="Backend: java,spring,postgres,docker" title="Backend" />
