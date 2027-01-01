@@ -14,16 +14,31 @@
 
 <p align="center">
   <img src="./assets/stack-row-1.svg" alt="Backend &amp; Infra and Tools &amp; Security" /><br>
-  <img height="32" src="https://skillicons.dev/icons?i=java,spring,postgres,docker&theme=light" alt="Backend: Java, Spring, PostgreSQL, Docker" title="Backend & Infra" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,docker&theme=dark">
+    <img height="32" src="https://skillicons.dev/icons?i=java,spring,postgres,docker&theme=light" alt="Backend: Java, Spring, PostgreSQL, Docker" title="Backend & Infra" />
+  </picture>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="32" src="https://skillicons.dev/icons?i=linux,bash,git&theme=light" alt="Tools & Security: Linux, Bash, Git" title="Tools & Security" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,bash,git&theme=dark">
+    <img height="32" src="https://skillicons.dev/icons?i=linux,bash,git&theme=light" alt="Tools & Security: Linux, Bash, Git" title="Tools & Security" />
+  </picture>
   <br><br>
   <img src="./assets/stack-row-2.svg" alt="Core Languages, Game Dev and Web &amp; Design" /><br>
-  <img height="32" src="https://skillicons.dev/icons?i=c,cpp,python&theme=light" alt="Languages: C, C++, Python" title="Core Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,python&theme=dark">
+    <img height="32" src="https://skillicons.dev/icons?i=c,cpp,python&theme=light" alt="Languages: C, C++, Python" title="Core Languages" />
+  </picture>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="32" src="https://skillicons.dev/icons?i=cs,unity&theme=light" alt="Game Dev: C#, Unity" title="Game Dev" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,unity&theme=dark">
+    <img height="32" src="https://skillicons.dev/icons?i=cs,unity&theme=light" alt="Game Dev: C#, Unity" title="Game Dev" />
+  </picture>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="32" src="https://skillicons.dev/icons?i=html,css,js,figma&theme=light" alt="Web & Design: HTML, CSS, JavaScript, Figma" title="Web & Design" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,figma&theme=dark">
+    <img height="32" src="https://skillicons.dev/icons?i=html,css,js,figma&theme=light" alt="Web & Design: HTML, CSS, JavaScript, Figma" title="Web & Design" />
+  </picture>
 </p>
 
 <br>
