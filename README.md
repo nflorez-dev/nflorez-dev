@@ -7,7 +7,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nelson-fl%C3%B3rez-26b788435/" target="_blank" rel="noopener">LinkedIn</a> ·
-  <a href="mailto:nflorez.dev@gmail.com">Email</a>
+  <a href="mailto:nflorez.dev@gmail.com">Email</a> ·
+  <a href="https://nflorez-dev.github.io/portfolio/" target="_blank" rel="noopener">Portfolio</a>
 </p>
 
 <br>
